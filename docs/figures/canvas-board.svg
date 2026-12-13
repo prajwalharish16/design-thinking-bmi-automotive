@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Business model canvas board: what AI and IoT change in German automotive business models</title>
+  <desc id="d">A nine-block business model canvas drawn as a board with sticky notes. Gold notes hold what the paper says; grey-brown notes mark blocks the paper does not cover. Key partners: suppliers and OEMs share data platforms; supply-chain knowledge sharing. Key activities: AI predictive analytics; reskilling and participatory design. Key resources: operational data as a strategic asset; skilled workforce. Value proposition: predictive maintenance as a service; remote monitoring; digital product-service systems; outcome-based offers. Customer relationships: continuous service; co-creation with customers. Channels, customer segments and cost structure: not covered in the paper. Revenue streams: recurring service revenue; data-based services instead of one-time product sales.</desc>
+  <defs>
+    <style>
+      text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #FFFFFF; text-anchor: middle; }
+      .h { font-size: 12px; font-weight: 700; }
+      .n { font-size: 11.5px; }
+      .cell { fill: none; stroke: #8C8279; stroke-width: 1.5; }
+    </style>
+    <!-- sticky note: gold with folded corner -->
+    <symbol id="g2" viewBox="0 0 123 50"><path d="M0 0 H111 L123 12 V50 H0 Z" fill="#8A6300"/><path d="M111 0 V12 H123 Z" fill="#5E4400"/></symbol>
+    <symbol id="g3" viewBox="0 0 123 66"><path d="M0 0 H111 L123 12 V66 H0 Z" fill="#8A6300"/><path d="M111 0 V12 H123 Z" fill="#5E4400"/></symbol>
+    <symbol id="t2" viewBox="0 0 123 50"><path d="M0 0 H111 L123 12 V50 H0 Z" fill="#7A6B60"/><path d="M111 0 V12 H123 Z" fill="#564B43"/></symbol>
+  </defs>
+
+  <!-- grid -->
+  <rect class="cell" x="10"  y="10"  width="135" height="360" rx="6"/>
+  <rect class="cell" x="151" y="10"  width="135" height="177" rx="6"/>
+  <rect class="cell" x="151" y="193" width="135" height="177" rx="6"/>
+  <rect class="cell" x="292" y="10"  width="135" height="360" rx="6"/>
+  <rect class="cell" x="433" y="10"  width="135" height="177" rx="6"/>
+  <rect class="cell" x="433" y="193" width="135" height="177" rx="6"/>
+  <rect class="cell" x="574" y="10"  width="136" height="360" rx="6"/>
+  <rect class="cell" x="10"  y="376" width="347" height="134" rx="6"/>
+  <rect class="cell" x="363" y="376" width="347" height="134" rx="6"/>
+
+  <!-- headers -->
+  <rect x="16"  y="16"  width="123" height="24" rx="4" fill="#B5432C"/><text class="h" x="77.5"  y="32">Key partners</text>
+  <rect x="157" y="16"  width="123" height="24" rx="4" fill="#B5432C"/><text class="h" x="218.5" y="32">Key activities</text>
+  <rect x="157" y="199" width="123" height="24" rx="4" fill="#B5432C"/><text class="h" x="218.5" y="215">Key resources</text>
+  <rect x="298" y="16"  width="123" height="24" rx="4" fill="#B5432C"/><text class="h" x="359.5" y="32">Value proposition</text>
+  <rect x="439" y="16"  width="123" height="24" rx="4" fill="#B5432C"/><text class="h" x="500.5" y="32">Relationships</text>
+  <rect x="439" y="199" width="123" height="24" rx="4" fill="#B5432C"/><text class="h" x="500.5" y="215">Channels</text>
+  <rect x="580" y="16"  width="124" height="24" rx="4" fill="#B5432C"/><text class="h" x="642"   y="32">Customer segments</text>
+  <rect x="16"  y="382" width="335" height="24" rx="4" fill="#B5432C"/><text class="h" x="183.5" y="398">Cost structure</text>
+  <rect x="369" y="382" width="335" height="24" rx="4" fill="#B5432C"/><text class="h" x="536.5" y="398">Revenue streams</text>
+
+  <!-- Key partners -->
+  <use href="#g3" x="16" y="50" width="123" height="66"/>
+  <text class="n" x="74" y="73">Suppliers and</text><text class="n" x="74" y="89">OEMs share</text><text class="n" x="74" y="105">data platforms</text>
+  <use href="#g3" x="16" y="124" width="123" height="66"/>
+  <text class="n" x="74" y="147">Supply-chain</text><text class="n" x="74" y="163">knowledge</text><text class="n" x="74" y="179">sharing</text>
+
+  <!-- Key activities -->
+  <use href="#g2" x="157" y="48" width="123" height="50"/>
+  <text class="n" x="215" y="69">AI predictive</text><text class="n" x="215" y="85">analytics</text>
+  <use href="#g3" x="157" y="106" width="123" height="66"/>
+  <text class="n" x="215" y="129">Reskilling and</text><text class="n" x="215" y="145">participatory</text><text class="n" x="215" y="161">design</text>
+
+  <!-- Key resources -->
+  <use href="#g3" x="157" y="231" width="123" height="66"/>
+  <text class="n" x="215" y="254">Operational</text><text class="n" x="215" y="270">data as a</text><text class="n" x="215" y="286">strategic asset</text>
+  <use href="#g2" x="157" y="305" width="123" height="50"/>
+  <text class="n" x="215" y="326">Skilled</text><text class="n" x="215" y="342">workforce</text>
+
+  <!-- Value proposition -->
+  <use href="#g3" x="298" y="50" width="123" height="66"/>
+  <text class="n" x="356" y="73">Predictive</text><text class="n" x="356" y="89">maintenance</text><text class="n" x="356" y="105">as a service</text>
+  <use href="#g2" x="298" y="124" width="123" height="50"/>
+  <text class="n" x="356" y="145">Remote</text><text class="n" x="356" y="161">monitoring</text>
+  <use href="#g3" x="298" y="182" width="123" height="66"/>
+  <text class="n" x="356" y="205">Digital</text><text class="n" x="356" y="221">product-service</text><text class="n" x="356" y="237">systems</text>
+  <use href="#g2" x="298" y="256" width="123" height="50"/>
+  <text class="n" x="356" y="277">Outcome-based</text><text class="n" x="356" y="293">offers</text>
+
+  <!-- Relationships -->
+  <use href="#g2" x="439" y="48" width="123" height="50"/>
+  <text class="n" x="497" y="69">Continuous</text><text class="n" x="497" y="85">service</text>
+  <use href="#g2" x="439" y="106" width="123" height="50"/>
+  <text class="n" x="497" y="127">Co-creation</text><text class="n" x="497" y="143">with customers</text>
+
+  <!-- Not covered -->
+  <use href="#t2" x="439" y="231" width="123" height="50"/>
+  <text class="n" x="497" y="252">Not covered</text><text class="n" x="497" y="268">in the paper</text>
+  <use href="#t2" x="580" y="50" width="124" height="50"/>
+  <text class="n" x="638" y="71">Not covered</text><text class="n" x="638" y="87">in the paper</text>
+  <path d="M16 416 H339 L351 428 V448 H16 Z" fill="#7A6B60"/><path d="M339 416 V428 H351 Z" fill="#564B43"/>
+  <text class="n" x="183" y="436">Not covered in the paper</text>
+
+  <!-- Revenue -->
+  <path d="M369 416 H692 L704 428 V448 H369 Z" fill="#8A6300"/><path d="M692 416 V428 H704 Z" fill="#5E4400"/>
+  <text class="n" x="536" y="436">Recurring service revenue</text>
+  <path d="M369 456 H692 L704 468 V500 H369 Z" fill="#8A6300"/><path d="M692 456 V468 H704 Z" fill="#5E4400"/>
+  <text class="n" x="536" y="474">Data-based services instead of</text><text class="n" x="536" y="490">one-time product sales</text>
+</svg>
